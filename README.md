@@ -21,6 +21,14 @@ An English sentiment classification application using DistilBERT, with a predict
 
 Machine Learning · NLP · Computer Vision · Intelligent Systems · Software Engineering
 
-## Find Me
+## Connect
 
-[Portfolio](https://sirawdink-abayneh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sirawdink-abayneh) · [Hugging Face](https://huggingface.co/siraw)
+<p>
+  <a href="https://github.com/siraw21"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" height="26"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/sirawdink-abayneh"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="26"></a>
+  &nbsp;&nbsp;
+  <a href="https://huggingface.co/siraw"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" height="26"></a>
+  &nbsp;&nbsp;
+  <a href="https://sirawdink-abayneh.vercel.app/">Portfolio</a>
+</p>
