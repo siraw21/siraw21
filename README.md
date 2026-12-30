@@ -1,4 +1,4 @@
-# Sirawdink Abayneh
+# Hi, I'm Sirawdink Abayneh
 
 **Curious enough to question. Driven to build better.**
 
