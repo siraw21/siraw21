@@ -1,8 +1,12 @@
-# Hi, I'm Sirawdink Abayneh
+<p align="center">
+  <img src="https://raw.githubusercontent.com/siraw21/siraw21/main/Futuristic%20Global%20Network%20Abstract.png" alt="Abstract global network banner" width="100%">
+</p>
 
-**Curious enough to question. Driven to build better.**
+<h1 align="center">Hi, I'm Sirawdink Abayneh</h1>
 
-Software Engineering · AI / ML
+<p align="center"><strong>Curious enough to question. Driven to build better.</strong></p>
+
+<p align="center">Software Engineering · AI / ML</p>
 
 I enjoy understanding how things work, questioning existing approaches, and building better solutions.
 
@@ -23,12 +27,9 @@ Machine Learning · NLP · Computer Vision · Intelligent Systems · Software En
 
 ## Connect
 
-<p>
-  <a href="https://github.com/siraw21"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" height="26"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/sirawdink-abayneh"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="26"></a>
-  &nbsp;&nbsp;
-  <a href="https://huggingface.co/siraw"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" height="26"></a>
-  &nbsp;&nbsp;
-  <a href="https://sirawdink-abayneh.vercel.app/">Portfolio</a>
+<p align="center">
+  <a href="https://github.com/siraw21"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" height="30"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/sirawdink-abayneh"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="30"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://huggingface.co/siraw"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" height="30"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://sirawdink-abayneh.vercel.app/"><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" alt="Portfolio" height="30"></a>
 </p>
